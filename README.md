@@ -7,7 +7,7 @@ Elle répond au cahier des charges suivant ✅✅✅
   - des dependences : numpy, pandas, pathlib, altair
 
 ### vous souhaitez visualiser ?✨
-![application-front](https://human-station.com/hubfs/image_dashboard_v1.jpg)") 
+![application-front](https://human-station.com/hubfs/image_dashboard_v1.jpg)
 
 ### Retour sur le site de human station
-[human-station]("https://www.human-station.com")
+[human-station](https://www.human-station.com)
