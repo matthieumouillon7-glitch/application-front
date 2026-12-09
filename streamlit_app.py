@@ -1,4 +1,7 @@
 import streamlit as st
+import pandas as pd
+import altair as alt
+
 
 st.title("🎈 Mon tableau de bord")
 st.write(
